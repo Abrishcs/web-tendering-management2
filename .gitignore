@@ -1,0 +1,25 @@
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# dotenv
+.env
+.env.local
+
+# Build outputs
+/frontend/dist/
+/frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Uploads and large assets (track with Git LFS if needed)
+/uploads/
